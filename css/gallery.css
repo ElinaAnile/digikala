@@ -1,0 +1,30 @@
+.gallery{
+    max-width: 1680px;
+    height: 270px;
+    margin: 20px auto;
+    .gallery-center{
+        width: 80%;
+        height: 100%;
+        display: flex;
+        margin: 0 auto;
+        gap: 20px;
+        .gallery-center-right{
+            width: 45%;
+            height: 100%;
+            img{
+                width: 600px;
+                height: 264px;
+                border-radius:16px ;
+            }
+        }
+        .gallery-center-left{
+            width:45% ;
+            height: 100%;
+            img{
+                width: 660px;
+                height: 264px;
+                border-radius: 16px;
+            }
+        }
+    }
+}

@@ -1,0 +1,64 @@
+.device{
+    max-width: 1680px;
+    height: 420px;
+    margin: 20px auto;
+    .device-center{
+        width: 85%;
+        height: 100%;
+        margin: 0 auto;
+        border: 1px solid lightgrey;
+        border-radius: 16px;
+        display: flex;
+        justify-content: flex-start;
+        column-gap: 5px;
+        overflow: hidden;
+        .device-center-item{
+            width: 24.5%;
+            height: 100%;
+            .device-center-item-top{
+                width: 100%;
+                padding: 15px 20px 0 0;
+                h1{
+                    font-size: 20px;
+                    margin-bottom: 10px;
+                }
+                p{
+                    font-size: 12px;
+                    color: gray;
+                }
+            }
+            .device-center-item-center{
+                width: 100%;
+                .device-center-item-center-data{
+                    width: 100%;
+                    padding: 10px;
+                    display: flex;
+                    justify-content: center;
+                    .device-center-item-center-data-img{
+                        padding-top: 10px;
+                        img{
+                            width: 120px;
+                            height: 120px;
+                        }
+                    }
+                }
+            }
+            .device-center-item-bottom{
+                width: 100%;
+                a{
+                    color: aqua;
+                    display: block;
+                    text-align: center;
+                    text-decoration: none;
+                    font-size: 12px;
+                }
+            }
+        }
+    }
+}
+.border-left{
+    border-left: 1px solid lightgray;
+}
+.border-bottom{
+    border-bottom: 1px solid lightgrey;
+}

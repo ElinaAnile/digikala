@@ -1,0 +1,20 @@
+.market{
+    width: fit-content;
+    height: 50px;
+    bottom:20px;
+    left: 15px;
+    position: fixed;
+    background-color: green;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 10px;
+    padding: 5px 10px;
+    span{
+        color: whitesmoke;
+    }
+    .fa-solid{
+        color: whitesmoke;
+    }
+}

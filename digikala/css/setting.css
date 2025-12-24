@@ -1,0 +1,61 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: digikala;
+  src: url(../fonts/digikala-font.woff2);
+}
+@font-face {
+  font-family: Yekan;
+  src: url(../fonts/Yekan.ttf);
+}
+
+body,
+html {
+  font-family: digikala;
+}
+.wrapper {
+  width: 100%;
+}
+.swiper-button-prev, .swiper-rtl .swiper-button-next , .swiper-button-next, .swiper-rtl .swiper-button-prev{
+width: 40px;
+    height: 40px;
+    background-color: #FFFFFF;
+    border-radius: 50%;
+    border: 1px solid lightgrey;
+}
+.swiper-button-prev:after, .swiper-rtl .swiper-button-next:after , .swiper-button-next:after, .swiper-rtl .swiper-button-prev:after{
+  font-size: 12px;
+  font-weight: bold;
+  color: black;
+}
+.swiper-button-disabled{
+    opacity: 0 !important;
+}
+.swiper-pagination-clickable .swiper-pagination-bullet{
+  width: 5px;
+  height: 5px;
+  background-color: #FFFFFF;
+}
+.swiper-pagination-bullet, .swiper-pagination-bullet-active{
+  width: 20px;
+  height: 5px;
+  border-radius: 0 !important;
+  border-radius: 5px !important;
+  background-color: #FFFFFF;
+}
+
+.swiper-button-next, .swiper-button-prev{
+  width: 40px;
+  height: 40px;
+}
+.BorderRTR{
+  border-radius: 0 10px 10px 0;
+}
+.swiper-pagination-bullet-active{
+  width: 20px !important;
+  height: 5px !important;
+  border-radius: 0;
+}
